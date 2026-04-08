@@ -1,0 +1,45 @@
+{
+  "dataset_path": "C:\\Users\\farha\\OneDrive\\Desktop\\project ds",
+  "epochs_requested": 25,
+  "epochs_trained": 17,
+  "class_names": [
+    "A+",
+    "A-",
+    "AB+",
+    "AB-",
+    "B+",
+    "B-",
+    "O+",
+    "O-"
+  ],
+  "class_weights": {
+    "0": 1.3263888888888888,
+    "1": 0.7439801699716714,
+    "2": 1.0611111111111111,
+    "3": 0.9854596622889306,
+    "4": 1.149343544857768,
+    "5": 1.0120423892100192,
+    "6": 0.8798157453936348,
+    "7": 1.0526052104208417
+  },
+  "split_counts": {
+    "train": 4202,
+    "validation": 1199,
+    "test": 599
+  },
+  "train_metrics": {
+    "loss": 0.48332637548446655,
+    "accuracy": 0.8086625337600708,
+    "top3_accuracy": 0.9909566640853882
+  },
+  "validation_metrics": {
+    "loss": 0.5216470956802368,
+    "accuracy": 0.7989991903305054,
+    "top3_accuracy": 0.9908257126808167
+  },
+  "test_metrics": {
+    "loss": 0.4784669280052185,
+    "accuracy": 0.813021719455719,
+    "top3_accuracy": 0.9933221936225891
+  }
+}
